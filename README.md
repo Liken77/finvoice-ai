@@ -2,6 +2,21 @@
 
 [![Spring AI Tests](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml/badge.svg)](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml)
 
+> **Portfólio | Java · Spring Boot · Spring AI · MySQL**
+>
+> Projeto de curso evoluído com resumo financeiro, validações, testes e correções de valores monetários.
+
+## Tour técnico rápido
+
+| Para avaliar | Onde começar |
+|---|---|
+| API REST e fluxo de voz | [TransactionController](src/main/java/dio/budgeting/infrastructure/http/TransactionController.java) |
+| Regra de negócio | [GetTransactionSummaryUseCase](src/main/java/dio/budgeting/application/GetTransactionSummaryUseCase.java) |
+| Testes do resumo | [GetTransactionSummaryUseCaseTest](src/test/java/dio/budgeting/application/GetTransactionSummaryUseCaseTest.java) |
+| Execução das verificações | [GitHub Actions](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml) |
+
+**Escopo:** 4 rotas REST; testes locais separados dos testes que dependem da OpenAI. Aplicação de estudo, não um serviço financeiro de produção.
+
 Projeto desenvolvido no desafio de Spring AI da DIO. A aplicação registra e consulta transações financeiras por endpoints REST ou comandos de voz. O áudio enviado pelo usuário é transcrito, interpretado pelo modelo e pode acionar casos de uso reais por Tool Calling. A resposta final é convertida para MP3.
 
 A base da DIO foi mantida com sua arquitetura em camadas e isolada neste repositório para facilitar leitura, execução e avaliação. Como evolução, foi criado um resumo financeiro com total geral e totais por categoria, além de validações para transações e arquivos de áudio.
@@ -103,9 +118,10 @@ Não é necessário instalar o Gradle globalmente, pois o projeto possui o Gradl
 
 ## Configuração
 
-Entre na pasta do projeto:
+Clone o repositório e entre na pasta do projeto:
 
 ```bash
+git clone https://github.com/Liken77/finvoice-ai.git
 cd finvoice-ai
 ```
 
@@ -324,3 +340,11 @@ Durante o desafio foram praticados:
 - [Documentação do Spring AI](https://docs.spring.io/spring-ai/reference/index.html)
 - [Documentação de transcrição da OpenAI](https://developers.openai.com/api/docs/guides/speech-to-text)
 - [Documentação de Text-to-Speech da OpenAI](https://developers.openai.com/api/docs/guides/text-to-speech)
+
+## Limitações e próximos passos
+
+- A integração de voz precisa de credencial e pode gerar custos de API.
+- O workflow executa a suíte local; não comprova a integração externa em tempo real.
+- Antes de um uso público, seriam necessários autenticação, autorização por usuário, controle de custos, proteção de dados e observabilidade.
+- A dependência Spring AI utilizada é uma versão milestone; uma atualização para uma versão estável merece validação específica.
+
