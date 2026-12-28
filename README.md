@@ -1,5 +1,7 @@
 # FinVoice — Assistente Financeiro Inteligente
 
+![FinVoice: Assistente financeiro por voz; diagrama ilustrativo do fluxo](docs/cover.svg)
+
 [![Spring AI Tests](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml/badge.svg)](https://github.com/Liken77/finvoice-ai/actions/workflows/spring-ai-tests.yml)
 
 > **Portfólio | Java · Spring Boot · Spring AI · MySQL**
