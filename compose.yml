@@ -7,7 +7,7 @@ services:
       MYSQL_USER: app
       MYSQL_PASSWORD: app
     ports:
-      - "3307:3306"
+      - "127.0.0.1:3307:3306"
     volumes:
       - transaction_data:/var/lib/mysql
     healthcheck:
