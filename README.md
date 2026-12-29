@@ -137,6 +137,8 @@ Nunca coloque uma chave real no `application.properties`, em arquivos versionado
 
 ## Banco de dados
 
+> Ambiente local de demonstração. O MySQL é publicado apenas em `127.0.0.1`. Não use os valores de desenvolvimento em produção; não exponha a API sem autenticação, limites de requisição e HTTPS. O log do Spring AI usa WARN por padrão para reduzir exposição de dados em diagnósticos.
+
 O `compose.yml` cria um MySQL para desenvolvimento com estas configurações:
 
 | Item | Valor |
